@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "ÐÂÔ´",
+      "name": "jan22222",
+      "type": 0,
+      "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "parses": [],
+  "lives": [],
+  "doh": [],
+  "ads": [],
+  "proxy": [],
+  "rules": [],
+  "ijk": []
+}
